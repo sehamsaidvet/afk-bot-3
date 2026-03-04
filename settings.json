@@ -1,13 +1,13 @@
 {
   "bot-account": {
-    "username": "AFKBot", 
+    "username": "AFKBot-3", 
     "password": "",
     "type": "offline"
   },
 
   "server": {
-    "ip": "Tyrox_x.aternos.me", 
-    "port": 48211,   
+    "ip": "yrk_gaming.aternos.me", 
+    "port": 43719,   
     "version": "1.12.1"   
   },
 
